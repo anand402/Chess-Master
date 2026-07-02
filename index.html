@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chess Master</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="game-shell">
+<section class="chess-card">
+  <div class="compact-toolbar">
+    <div class="brand">Chess Master</div>
+    <label>Level<select id="difficulty"><option value="easy">Easy</option><option value="normal" selected>Normal</option><option value="hard">Hard</option></select></label>
+    <label>Board<select id="boardTheme"><option value="blue" selected>Blue</option><option value="green">Green</option><option value="brown">Brown</option><option value="purple">Purple</option></select></label>
+    <label>Pieces<select id="pieceStyle"><option value="unicode" selected>Classic</option><option value="letters">Letters</option><option value="emoji">Emoji</option></select></label>
+    <label>White<select id="whiteColor"><option value="white" selected>White</option><option value="gold">Gold</option><option value="cyan">Cyan</option><option value="pink">Pink</option></select></label>
+    <label>Black<select id="blackColor"><option value="black" selected>Black</option><option value="red">Red</option><option value="violet">Violet</option><option value="green">Green</option></select></label>
+    <button id="newGameBtn">New</button>
+  </div>
+  <div class="board-zone">
+    <div id="status" class="floating-status">White to move.</div>
+    <div id="lastMoveText" class="floating-last-move">Last move: none</div>
+    <div id="board" class="board" aria-label="Chess board"></div>
+    <div id="overlay" class="board-overlay hidden">
+      <div class="overlay-card">
+        <div id="overlayIcon" class="overlay-icon">🏆</div>
+        <h2 id="overlayTitle">You Win!</h2>
+        <p id="overlayText">White wins the game.</p>
+        <div id="lastMoveTrace" class="last-trace"></div>
+        <button id="okWinBtn">OK</button>
+      </div>
+    </div>
+  </div>
+  <div id="backtraceBox" class="hidden-backtrace">No move yet.</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
